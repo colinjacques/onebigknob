@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+7424349af53db26f304d2324efb40bbe SingleKnobVST_artefacts/JuceLibraryCode/SingleKnobVST_AU/PkgInfo
+a9cae8fbdf4cab5650df0e05462ba58c SingleKnobVST_artefacts/JuceLibraryCode/SingleKnobVST_Standalone/PkgInfo
+33107adca3856142fe03ffdff7218fa3 SingleKnobVST_artefacts/JuceLibraryCode/SingleKnobVST_VST3/PkgInfo

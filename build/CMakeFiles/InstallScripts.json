@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/cjacques/Downloads/vsttest/build/cmake_install.cmake",
+		"/Users/cjacques/Downloads/vsttest/build/JUCE/cmake_install.cmake",
+		"/Users/cjacques/Downloads/vsttest/build/JUCE/modules/cmake_install.cmake",
+		"/Users/cjacques/Downloads/vsttest/build/JUCE/extras/Build/cmake_install.cmake",
+		"/Users/cjacques/Downloads/vsttest/build/JUCE/extras/Build/juceaide/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
